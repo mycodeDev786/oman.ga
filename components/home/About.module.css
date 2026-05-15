@@ -1,0 +1,108 @@
+.section {
+  padding: 6rem 2rem;
+  background: var(--sand-light);
+}
+
+.grid {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+/* Text */
+.text p {
+  color: var(--gray);
+  line-height: 1.85;
+  margin: 1.5rem 0;
+  font-size: 1rem;
+}
+
+.chips {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 2rem 0 2.5rem;
+}
+
+.chip {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: var(--white);
+  border: 1px solid rgba(201, 168, 76, 0.2);
+  border-left: 3px solid var(--gold);
+  padding: 1rem;
+  border-radius: 6px;
+}
+
+.chipIcon {
+  font-size: 1.2rem;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.chipLabel {
+  font-size: 0.83rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1.45;
+}
+
+/* Image */
+.imageWrap {
+  position: relative;
+}
+
+.image {
+  width: 100%;
+  height: 480px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.badge {
+  position: absolute;
+  bottom: -24px;
+  left: -24px;
+  background: var(--navy);
+  border: 2px solid var(--gold);
+  border-radius: 8px;
+  padding: 1.25rem 1.75rem;
+  text-align: center;
+}
+
+.badge strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--gold);
+  display: block;
+  line-height: 1;
+}
+
+.badge span {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.7);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .badge {
+    left: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .chips {
+    grid-template-columns: 1fr;
+  }
+}
